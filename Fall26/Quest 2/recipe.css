@@ -1,0 +1,46 @@
+body{
+    font-family: Cambria, Cochin, Georgia, Times, Times New Roman, serif;
+    background-color: white;
+    font-size: 11pt;
+}
+
+h1,h2,h3{
+    color: #a4a400;
+}
+h1{
+    background-color: #f0f0f0;
+    font-size: 22pt bold;
+    text-align: center;
+    font-family: Century Gothic, Futura, Segoe UI, Tahoma, Geneva, Verdana, or just sans-serif;
+}
+h2,h3{
+    background-color: #f0f0f0;
+    font-size: 18pt;
+    text-align: left;
+    font-family: Century Gothic, Futura, Segoe UI, Tahoma, Geneva, Verdana, or just sans-serif;
+}
+
+p{
+    text-indent: 2em;
+    font: 1em georgia;
+
+}
+ul,ol{
+    background-color: white;
+    font: 1em cochin ;
+}
+ul{
+    list-style-image: url(pie_icon.gif) ;
+}
+a{
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+#right_p{
+    text-align: right;
+}
+.italic{
+    font-style: italic ;
+    background-color: #FFFFC8;
+}
